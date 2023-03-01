@@ -25,9 +25,11 @@
 2. go into the `~/public` directory 
 3. (This step only done once ) clone `https://github.com/dmwm/CMSKubernetes`
 4. go to `CMSKubernetes/kubernetes/cmsweb` 
-5. (this step only done once) download the config.cmsweb-testbed file
+5. (This step only done once) Create a file called `config.cmsweb-testbed` and fill it with text from here: 
+        
+        https://gitlab.cern.ch/cmsweb-k8s/users_config/-/blob/master/config.preprod/config.cmsweb-testbed
 
-        wget https://cernbox.cern.ch/index.php/s/ibTvZrd5Sm6MlyD/download -O 
+If you don't have permission to access this, email the [cmsweb-registry egroup](https://e-groups.cern.ch/e-groups/Egroup.do?egroupId=10431689&AI_USERNAME=CSUTANTA&searchField=0&searchMethod=0&searchValue=cmsweb-registry&pageSize=30&hideSearchFields=false&searchMemberOnly=false&searchAdminOnly=false&AI_SESSION=723CC57F55551770F367DC803E0AAD1A). 
 
 6. set environment variables
 
