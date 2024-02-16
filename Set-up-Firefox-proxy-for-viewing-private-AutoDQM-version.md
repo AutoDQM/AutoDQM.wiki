@@ -12,3 +12,5 @@ After completing 3 and 4, your Connection Settings page should look like this:
 
 ![image](https://github.com/AutoDQM/AutoDQM/assets/55857232/b93dfc46-9cfa-4791-a16b-90884e4aef4a)
  
+
+Proceed to forward your lxplus ssh 
