@@ -6,7 +6,7 @@
 3. Select "Manual proxy configuration" 
 
 4. fill "SOCKS Host" with "localhost" 
-   fill "Port" in the same line as SOCKS Host with "1080" (it can be other port numbers, so long as you forward your ssh to the same port number) 
+   fill "Port" in the same line as SOCKS Host with "1080" (other port numbers than 1080 is OK as well, so long as you forward your ssh to the same port number) 
 
 After completing 3 and 4, your Connection Settings page should look like this: 
 
